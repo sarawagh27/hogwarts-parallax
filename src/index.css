@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-night: #02060d;
+  --color-moon: #dfe9f2;
+  --color-gold: #ecd9ae;
+  --font-title: 'Cinzel Decorative', Georgia, serif;
+  --font-body: 'IM Fell English', Georgia, serif;
+}
+
+@utility text-gilded {
+  background: linear-gradient(#fff3d2 15%, #f4cf86 55%, #a86f2c 95%);
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0.04em 0.12em rgb(0 8 20 / 0.75));
+}
+
+@utility mist {
+  position: absolute;
+  left: -30%;
+  width: 160%;
+  height: 34%;
+  pointer-events: none;
+  background:
+    radial-gradient(closest-side, rgb(150 185 210 / 0.3), transparent) 0 0 / 55% 100% no-repeat,
+    radial-gradient(closest-side, rgb(130 170 200 / 0.22), transparent) 80% 40% / 50% 80% no-repeat;
+}
